@@ -201,3 +201,4 @@ Pablo Barros - pablovin@gmail.com
 
 - [Twitter](https://twitter.com/PBarros_br)
 - [Google Scholar](https://scholar.google.com/citations?user=LU9tpkMAAAAJ)
+[Task-2 Viva Video](https://files.coventry.aula.education/a1a1ae3417a76656056cfbcfd702271b7043scn___task_2_final_viva_video.mp4) 
